@@ -1,0 +1,351 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Main background color for the entire application */
+    --background: 0 0% 100%;
+    /* Primary text color throughout the application */
+    --foreground: 222.2 84% 4.9%;
+
+    /* Background color for card components */
+    --card: 0 0% 100%;
+    /* Text color inside cards */
+    --card-foreground: 222.2 84% 4.9%;
+
+    /* Background color for popover/dropdown menus */
+    --popover: 0 0% 100%;
+    /* Text color for content inside popovers */
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Main brand color for primary buttons and important UI elements */
+    --primary: 220 100% 47%;
+    --primary2: hsl(220, 63%, 37%);
+    /* Text color on primary-colored elements */
+    --primary-foreground: 210 40% 98%;
+
+    /* Used for secondary buttons and less prominent UI elements */
+    --secondary: 216 40% 96.1%;
+    /* Text color on secondary-colored elements */
+    --secondary-foreground: 220 68% 34%;
+
+    /* Used for subtle backgrounds and disabled states */
+    --muted: 216 40% 96.1%;
+    /* Text color for muted/disabled elements */
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    /* Highlight color for hover states and selected items */
+    --accent: 0 0% 91%;
+    /* Text color on accented elements */
+    --accent-foreground: 220 68% 34%;
+
+    /* Used for delete buttons, error states, and warnings */
+    --destructive: 12 84.2% 55%;
+    /* Text color on destructive elements */
+    --destructive-foreground: 210 40% 98%;
+
+    /* Warning colors for alerts, notifications, and caution buttons */
+    --warning: 0 100% 50%;
+    /* Light warning background for subtle alerts */
+    --warning-light: 0 100% 95%; 
+    /* Darker warning color for hover states */
+    --warning-hover: 0 100% 40%;
+
+    /* Default border color for UI elements */
+    --border: 0 0% 81.4%;
+    /* Border/background color for form inputs */
+    --input: 214.3 31.8% 91.4%;
+    /* Focus ring color for interactive elements */
+    --ring: 220 100% 47%;
+
+    /* Background color for add buttons - blue theme for light mode */
+    --add-button-bg: 220 100% 95%;
+    /* Text color for add buttons - using blue color */
+    --add-button-text: 220 82% 60%;
+    /* Background color for add buttons on hover - slightly darker blue */
+    --add-button-bg-hover: 220 100% 90%;
+
+    /* Border radius for UI elements */
+    --radius: 0.5rem;
+
+    /* Background color for the sidebar */
+    --sidebar-background: 220 30% 98%;
+    /* Text color inside the sidebar */
+    --sidebar-foreground: 220 30% 26%;
+
+    /* Color for active/selected items in sidebar */
+    --sidebar-primary: 220 68% 34%;
+    /* Text color on primary sidebar elements */
+    --sidebar-primary-foreground: 0 0% 98%;
+    /* Background for hover/focus states in sidebar */
+    --sidebar-accent: 24 30% 96%;
+    /* Text color on accented sidebar elements */
+    --sidebar-accent-foreground: 220 68% 34%;
+    /* Border color for sidebar elements */
+    --sidebar-border: 220 13% 91%;
+    /* Focus indicator color for sidebar elements */
+    --sidebar-ring: 220 68% 45%;
+
+    /* Width of the expanded sidebar */
+    --sidebar-width: 20rem;
+    /* Width of collapsed/icon-only sidebar */
+    --sidebar-width-icon: 3rem;
+    /* Width of sidebar on mobile (hidden by default) */
+    --sidebar-width-mobile: 0rem;
+
+    /* Blue gradient used for branded UI elements */
+    --pickup2-gradient: linear-gradient(180deg, #1b358f 0%, #3c61e0 100%);
+    /* Alternative blue gradient for variety */
+    --pickup2-gradient-2: linear-gradient(292.87deg, #1b358f 14.83%, #3c61e0 85.17%);
+    /* Secondary blue gradient for complementary elements */
+    --pc2-blue-secondary: linear-gradient(135deg, #3b5bdb, #4c6ef5);
+    /* Orange gradient for CTA buttons */
+    --pc2-orange-button: linear-gradient(90deg, #fa902e 0%, #bf6816 100%);
+    /* Complex blue gradient for special UI components */
+    --pc2-blue: linear-gradient(30.08deg, #242155 19.76%, #262d60 36.97%, #44c7f1 129.27%);
+    /* Primary orange brand color */
+    --main-orange: hsl(19, 82%, 60%);
+    /* Darker orange for hover/active states */
+    --main-orange-dark: #d95213;
+    /* Darkest blue, used for important UI elements */
+    --dark-blue: #04134c;
+    /* Primary blue brand color */
+    --main-blue: #1b4390;
+    /* Secondary blue for supporting elements */
+    --main-secondary: #3b5bdb;
+  }
+
+  /* ============== DARK MODE ============== */
+
+  .dark {
+    /* Main background color for the entire application (dark mode) */
+    --background2: hsl(218, 73%, 24%);
+    --background: 222.2 84% 4.9%;
+    /* Primary text color throughout the application (dark mode) */
+    --foreground: 210 40% 98%;
+
+    /* Background color for card components (dark mode) */
+    --card: 222.2 47% 11%;
+    /* Text color inside cards (dark mode) */
+    --card-foreground: 210 40% 98%;
+
+    /* Background color for popover/dropdown menus (dark mode) */
+    --popover: 222.2 47% 11%;
+    /* Text color for content inside popovers (dark mode) */
+    --popover-foreground: 210 40% 98%;
+
+    /* Main brand color for primary buttons and important UI elements (dark mode) */
+    --primary: 217.2 91.2% 59.8%;
+    /* Text color on primary-colored elements (dark mode) */
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    /* Used for secondary buttons and less prominent UI elements (dark mode) */
+    --secondary: 217.2 32.6% 17.5%;
+    /* Text color on secondary-colored elements (dark mode) */
+    --secondary-foreground: 210 40% 98%;
+
+    /* Used for subtle backgrounds and disabled states (dark mode) */
+    --muted: 217.2 32.6% 17.5%;
+    /* Text color for muted/disabled elements (dark mode) */
+    --muted-foreground: 215 20.2% 65.1%;
+
+    /* Highlight color for hover states and selected items (dark mode) */
+    --accent: 217.2 32.6% 17.5%;
+    /* Text color on accented elements (dark mode) */
+    --accent-foreground: 210 40% 98%;
+
+    /* Used for delete buttons, error states, and warnings (dark mode) */
+    --destructive: 0 62.8% 30.6%;
+    /* Text color on destructive elements (dark mode) */
+    --destructive-foreground: 210 40% 98%;
+
+    /* Border color for UI elements (dark mode) */
+    --border: 218 72.6% 24%;
+    /* Border/background color for form inputs (dark mode) */
+    --input: 217.2 32.6% 17.5%;
+    /* Focus ring color for interactive elements (dark mode) */
+    --ring: 224.3 76.3% 48%;
+
+    /* Background color for add buttons (dark mode) - blue themed */
+    --add-button-bg: 220 50% 20%;
+    /* Text color for add buttons (dark mode) - light blue */
+    --add-button-text: 220 80% 70%;
+    /* Background color for add buttons on hover (dark mode) - slightly lighter blue */
+    --add-button-bg-hover: 220 50% 25%;
+
+    /* Border radius for UI elements (dark mode) */
+    --radius: 0.5rem;
+    /* Warning colors for alerts, notifications, and caution buttons (dark mode) */
+    --warning: 0 80% 65%;
+    /* Light warning background for subtle alerts (dark mode) */
+    --warning-light: 0 30% 20%; 
+    /* Darker warning color for hover states (dark mode) */
+    --warning-hover: 0 90% 70%;
+
+    /* Background color for the sidebar (dark mode) */
+    --sidebar-background: 220 32% 12%;
+    /* Text color inside the sidebar (dark mode) */
+    --sidebar-foreground: 220 15% 90%;
+    /* Color for active/selected items in sidebar (dark mode) */
+    --sidebar-primary: 220 60% 80%;
+    /* Text color on primary sidebar elements (dark mode) */
+    --sidebar-primary-foreground: 0 0% 100%;
+    /* Background for hover/focus states in sidebar (dark mode) */
+    --sidebar-accent: 220 20% 18%;
+    /* Text color on accented sidebar elements (dark mode) */
+    --sidebar-accent-foreground: 220 15% 90%;
+    /* Border color for sidebar elements (dark mode) */
+    --sidebar-border: 220 25% 20%;
+    /* Focus indicator color for sidebar elements (dark mode) */
+    --sidebar-ring: 220 60% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Modern form styling */
+  .form-input-modern {
+    @apply bg-background border-input hover:border-ring/50 focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background transition-colors duration-200;
+  }
+
+  /* Hover state */
+  input:not([type="checkbox"]):not([type="radio"]):hover,
+  select:hover,
+  .select-trigger:hover,
+  textarea:hover {
+    @apply border-ring/50 transition-colors duration-200;
+  }
+
+  /* Focus state */
+  input:not([type="checkbox"]):not([type="radio"]):focus,
+  select:focus-visible,
+  .select-trigger:focus-visible,
+  textarea:focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-1 ring-offset-background transition-all duration-200;
+  }
+
+  /* Custom number input spinner styles */
+  input[type="number"] {
+    -moz-appearance: textfield;
+    @apply bg-background border-input rounded-md px-3 py-2 text-sm;
+  }
+
+  /* Remove Webkit (Chrome, Safari, Edge) spinners */
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  /* Remove Firefox spinners */
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+ 
+  /* Prevent mobile zoom on input focus */
+  @media (max-width: 768px) {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+    textarea,
+    select {
+      font-size: 16px !important;
+    }
+  }
+}
+
+/* ============== macOS/iOS Style Scrollbars ============== */
+/* Global thin, auto-hiding scrollbars for all platforms */
+
+/* Webkit browsers (Chrome, Safari, Edge, Opera) */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  transition: background-color 0.2s ease;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+*::-webkit-scrollbar-thumb:active {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Dark mode scrollbar */
+.dark *::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.dark *::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.dark *::-webkit-scrollbar-thumb:active {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Firefox - thin scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+
+.dark * {
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+/* For elements that should always show scrollbar when needed */
+.scrollbar-auto-hide {
+  scrollbar-gutter: auto;
+}
+
+.scrollbar-auto-hide::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scrollbar-auto-hide::-webkit-scrollbar-thumb {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.scrollbar-auto-hide:hover::-webkit-scrollbar-thumb,
+.scrollbar-auto-hide:active::-webkit-scrollbar-thumb {
+  opacity: 1;
+}
+
+/* iOS and Android - use native thin scrollbars */
+@supports (-webkit-overflow-scrolling: touch) {
+  * {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Mobile-specific: thinner scrollbars */
+@media (max-width: 768px) {
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  * {
+    scrollbar-width: thin;
+  }
+}
